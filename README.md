@@ -26,6 +26,16 @@ python3 -c 'from pathlib import Path; print(len(Path("scratch-run-1/entry.txt").
 
 The printed line length must be `96`; both SHA-256 hashes must match. The output contains exactly one nonempty line followed by one LF newline.
 
+## Local verification
+
+Two independent runs produced byte-identical output:
+
+```text
+2be8efc85e3d50e59f65e6a15c3deb9ccbb3480e1ec37fe46fc5563b30e15580  entry.txt
+```
+
+Line: 96 characters. File: 97 bytes (line + trailing LF). Valid UTF-8, one line only.
+
 ## How it was chosen
 
 Seven original candidates were drafted for this entry. Each explicitly forecasts a 2027 economic crisis, includes a concrete economic figure beyond the year, and gives someone a short spoken quote. Each fits within 140 characters, even with the output newline included.
