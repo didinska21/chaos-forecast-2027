@@ -36,6 +36,8 @@ Two independent runs produced byte-identical output:
 
 Line: 96 characters. File: 97 bytes (line + trailing LF). Valid UTF-8, one line only.
 
+Kit pre-submit check (`makefun check`, commit 6d6c3c0b): competition_open, snapshot, license_osi and entrypoint all pass; only transcripts_present fails pre-bundle, as expected — the parent bundles the build sessions at submit time.
+
 ## How it was chosen
 
 Seven original candidates were drafted for this entry. Each explicitly forecasts a 2027 economic crisis, includes a concrete economic figure beyond the year, and gives someone a short spoken quote. Each fits within 140 characters, even with the output newline included.
